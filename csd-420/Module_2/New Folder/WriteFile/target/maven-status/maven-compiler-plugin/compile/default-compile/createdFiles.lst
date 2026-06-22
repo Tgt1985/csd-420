@@ -1,0 +1,5 @@
+com\mycompany\writefile\App.class
+com\mycompany\writefile\SystemInfo.class
+com\mycompany\writefile\ReadFile.class
+com\mycompany\writefile\WriteFile.class
+module-info.class
